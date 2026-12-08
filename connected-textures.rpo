@@ -1,9 +1,0 @@
-{
-    clearerGlass: false,
-    clearerStainedGlass: false,
-    clearerTintedGlass: true,
-    newJukebox: true,
-    truerCopperGrates: false,
-    connectedNetherite: false,
-    connectedSlimeAndHoney: true
-}
