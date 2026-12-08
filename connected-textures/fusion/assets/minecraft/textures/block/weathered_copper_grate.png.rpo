@@ -1,0 +1,4 @@
+{
+  "condition": "!truerCopperGrates",
+  "fallback": "assets/minecraft/textures/block/weathered_copper_grate_true.png"
+}

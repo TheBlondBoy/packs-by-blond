@@ -1,0 +1,4 @@
+{
+  "condition": "!version('minecraft', '>=26.4')",
+  "fallback": "respackopts_new.json5"
+}

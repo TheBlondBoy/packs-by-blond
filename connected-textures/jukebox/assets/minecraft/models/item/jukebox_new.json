@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_top",
+  "textures": {
+    "side": "minecraft:item/jukebox_side_new",
+    "top": "minecraft:item/jukebox_top_new"
+  }
+}

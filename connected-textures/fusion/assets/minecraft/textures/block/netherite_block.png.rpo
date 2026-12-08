@@ -1,0 +1,4 @@
+{
+  "condition": "!connectedNetherite",
+  "fallback": "assets/minecraft/textures/block/netherite_block_connected.png"
+}

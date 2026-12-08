@@ -5,5 +5,13 @@
   "rpo.connectedTexturesByBlond.clearerStainedGlass":  "Clearer Stained Glass",
   "rpo.connectedTexturesByBlond.clearerStainedGlass.tooltip":  "Removes most of the scratches from stained glass.",
   "rpo.connectedTexturesByBlond.clearerTintedGlass":  "Clearer Tinted Glass",
-  "rpo.connectedTexturesByBlond.clearerTintedGlass.tooltip":  "Removes the scratches from tinted glass."
+  "rpo.connectedTexturesByBlond.clearerTintedGlass.tooltip":  "Removes the scratches from tinted glass.",
+  "rpo.connectedTexturesByBlond.newJukebox":  "New Jukebox",
+  "rpo.connectedTexturesByBlond.newJukebox.tooltip":  "Enables the new jukebox texture from 26.4.",
+  "rpo.connectedTexturesByBlond.truerCopperGrates":  "Truer Copper Grates",
+  "rpo.connectedTexturesByBlond.truerCopperGrates.tooltip":  "Make the copper grates truer to vanilla.",
+  "rpo.connectedTexturesByBlond.connectedNetherite":  "Fully Connected Netherite",
+  "rpo.connectedTexturesByBlond.connectedNetherite.tooltip":  "Make Netherite look like the other connected blocks instead of retaining it's segmented look.",
+  "rpo.connectedTexturesByBlond.connectedSlimeAndHoney":  "Connected Slime and Honey Blocks",
+  "rpo.connectedTexturesByBlond.connectedSlimeAndHoney.tooltip":  "Connect Slime and Honey Blocks. May look weird when the blocks are moving."
 }

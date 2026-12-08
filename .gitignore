@@ -1,0 +1,12 @@
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea/*
+!.idea/scopes
+/connected-double-slabs/.idea
+/connected-textures/.idea
+/prideful-potions/.idea
+/rabbit-remodel/.idea
+/unique-potions/.idea

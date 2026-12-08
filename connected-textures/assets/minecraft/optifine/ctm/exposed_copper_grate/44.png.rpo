@@ -1,0 +1,4 @@
+{
+  "condition": "!truerCopperGrates",
+  "fallback": "assets/minecraft/optifine/ctm/exposed_copper_grate/44_true.png"
+}

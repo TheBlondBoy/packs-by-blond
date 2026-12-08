@@ -5,6 +5,10 @@
   conf: {
     clearerGlass: false,
     clearerStainedGlass: false,
-    clearerTintedGlass: true
+    clearerTintedGlass: true,
+    newJukebox: false,
+    truerCopperGrates: false,
+    connectedNetherite: false,
+    connectedSlimeAndHoney: true
   }
 }

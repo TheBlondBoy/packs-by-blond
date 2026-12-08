@@ -1,0 +1,4 @@
+{
+  "condition": "!connectedNetherite",
+  "fallback": "assets/minecraft/optifine/ctm/netherite_block/12_connected.png"
+}

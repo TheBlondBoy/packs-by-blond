@@ -1,0 +1,4 @@
+{
+  "condition": "!newJukebox",
+  "fallback": "assets/minecraft/models/item/jukebox_new.json"
+}

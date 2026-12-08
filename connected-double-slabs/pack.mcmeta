@@ -6,7 +6,7 @@
       "max_inclusive": 64
     },
 	"min_format": 15,
-	"max_format": 97,
+	"max_format": 104,
     "description": "Making the double slab block useful with CTM!"
   },
   "fusion": {

@@ -6,7 +6,7 @@
       "max_inclusive": 64
     },
 	"min_format": 15,
-	"max_format": 97,
+	"max_format": 104,
     "description": "Distinct potions themed after Pride flags!"
   },
   "overlays": {
@@ -22,10 +22,19 @@
         "directory": "1.21.5-",
         "formats": {
           "min_inclusive": 55,
-          "max_inclusive": 97
+          "max_inclusive": 104
         },
 		"min_format": 55,
-		"max_format": 97
+		"max_format": 104
+      },
+      {
+        "directory": "26.4-",
+        "formats": {
+          "min_inclusive": 104,
+          "max_inclusive": 104
+        },
+		"min_format": 104,
+		"max_format": 104
       }
     ]
   }

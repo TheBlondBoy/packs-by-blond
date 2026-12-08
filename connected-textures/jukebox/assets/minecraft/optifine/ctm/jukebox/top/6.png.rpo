@@ -1,0 +1,4 @@
+{
+  "condition": "newJukebox",
+  "fallback": "assets/minecraft/optifine/ctm/jukebox/top/6_new.png"
+}

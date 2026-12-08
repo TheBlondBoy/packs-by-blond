@@ -6,10 +6,32 @@
       "max_inclusive": 64
     },
 	"min_format": 15,
-	"max_format": 97,
+	"max_format": 104,
     "description": "The definitive CTM pack. Maybe"
   },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "slime",
+        "formats": {
+          "min_inclusive": 34,
+          "max_inclusive": 104
+        },
+        "min_format": 34,
+        "max_format": 104
+      },
+      {
+        "directory": "jukebox",
+        "formats": {
+          "min_inclusive": 98,
+          "max_inclusive": 104
+        },
+        "min_format": 98,
+        "max_format": 104
+      }
+    ]
+  },
   "fusion": {
-  "overrides_folder": "fusion"
+    "overrides_folder": "fusion"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "loader": "fusion:model",
+  "type": "fusion:connecting",
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "particle": "minecraft:item/jukebox_side_new",
+    "bottom": "minecraft:block/jukebox_bottom_new",
+    "side": "minecraft:block/jukebox_side_new",
+    "top": "minecraft:block/jukebox_top_new"
+  },
+  "connections": [
+    {
+      "type": "and",
+      "predicates": [
+        {
+          "type": "is_same_block"
+        }
+      ]
+    }
+  ]
+}
